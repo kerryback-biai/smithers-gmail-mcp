@@ -1,0 +1,4 @@
+mcp
+uvicorn[standard]
+google-api-python-client
+google-auth-oauthlib
